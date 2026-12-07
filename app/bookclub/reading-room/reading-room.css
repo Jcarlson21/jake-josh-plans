@@ -1,0 +1,438 @@
+
+.reading-room {
+  --paper: #f1ecdf;
+  --ink: #26372c;
+  --green: #243c2e;
+  --gold: #a08753;
+  --muted: #898473;
+  --line: #d6cfbf;
+
+  min-height: 100vh;
+  padding: 0 7%;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.rr-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line);
+  font: 9px Arial, sans-serif;
+  letter-spacing: 2px;
+  color: var(--muted);
+}
+
+.rr-nav a {
+  color: var(--green);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.rr-header {
+  padding: 70px 0 45px;
+}
+
+.rr-eyebrow {
+  font: 9px Arial, sans-serif;
+  letter-spacing: 2px;
+  color: var(--gold);
+}
+
+.rr-header h1 {
+  font-size: clamp(45px, 7vw, 76px);
+  font-weight: normal;
+  letter-spacing: -3px;
+  margin: 18px 0 12px;
+}
+
+.rr-header p,
+.rr-schedule-heading p {
+  color: var(--muted);
+  font-size: 14px;
+  font-style: italic;
+}
+
+.rr-feature {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 65px;
+  padding: 45px;
+  background: #e8e2d5;
+  border: 1px solid var(--line);
+  align-items: center;
+}
+
+.rr-book-cover {
+  position: relative;
+  aspect-ratio: .68;
+  max-width: 280px;
+  width: 100%;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  color: #f4ead4;
+  background: #344d42;
+  box-shadow: 12px 15px 25px #0003;
+}
+
+.rr-cover-small,
+.rr-cover-author {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  font: 9px Arial, sans-serif;
+  letter-spacing: 3px;
+}
+
+.rr-cover-title {
+  position: relative;
+  z-index: 2;
+  font-size: 58px;
+  line-height: .83;
+  letter-spacing: -4px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.rr-cover-author {
+  font-size: 12px;
+}
+
+.rr-cover-art {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  opacity: .8;
+}
+
+.rr-sun {
+  position: absolute;
+  top: 17%;
+  left: 35%;
+  width: 95px;
+  height: 95px;
+  border-radius: 50%;
+  background: #c19a68;
+}
+
+.rr-mountains {
+  position: absolute;
+  bottom: 24%;
+  left: -15%;
+  width: 140%;
+  height: 40%;
+  background: #263b34;
+  clip-path: polygon(0 80%, 30% 0, 48% 70%, 70% 15%, 100% 100%);
+}
+
+.rr-river {
+  position: absolute;
+  bottom: -10%;
+  left: 25%;
+  width: 55%;
+  height: 65%;
+  background: #78938a;
+  clip-path: polygon(40% 0, 65% 0, 100% 100%, 0 100%);
+  opacity: .8;
+}
+
+.rr-book-details h2 {
+  font-size: 58px;
+  font-weight: normal;
+  letter-spacing: -3px;
+  margin: 18px 0 0;
+}
+
+.rr-book-details h3 {
+  font-size: 19px;
+  color: var(--gold);
+  font-weight: normal;
+  margin: 5px 0 25px;
+}
+
+.rr-description {
+  max-width: 470px;
+  color: #777466;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.rr-metadata {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 23px 0;
+  margin: 25px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.rr-metadata div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rr-metadata span,
+.rr-goal-label,
+.rr-progress-stats,
+.rr-completion small {
+  font: 9px Arial, sans-serif;
+  letter-spacing: 1px;
+  color: var(--muted);
+}
+
+.rr-metadata strong {
+  font-size: 12px;
+  font-weight: normal;
+}
+
+.rr-goal-label,
+.rr-progress-stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.rr-progress-track {
+  height: 5px;
+  background: #d0c8b8;
+  margin: 13px 0 10px;
+}
+
+.rr-progress-track div {
+  height: 100%;
+  background: var(--green);
+  transition: width .3s;
+}
+
+.rr-progress-stats strong {
+  color: var(--green);
+}
+
+.rr-small-note {
+  font-size: 11px;
+  color: var(--muted);
+  font-style: italic;
+  margin-top: 18px;
+}
+
+.rr-schedule {
+  padding: 75px 0;
+}
+
+.rr-schedule-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 35px;
+}
+
+.rr-schedule-heading h2 {
+  font-size: 43px;
+  font-weight: normal;
+  letter-spacing: -2px;
+  margin: 12px 0;
+}
+
+.rr-completion {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.rr-completion strong {
+  font-size: 42px;
+  font-weight: normal;
+}
+
+.rr-completion strong span {
+  color: var(--muted);
+  font-size: 20px;
+}
+
+.rr-table {
+  border-top: 1px solid var(--line);
+}
+
+.rr-table-head,
+.rr-row {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 150px;
+  align-items: center;
+  gap: 20px;
+}
+
+.rr-table-head {
+  padding: 15px 12px;
+  font: 9px Arial, sans-serif;
+  letter-spacing: 1.5px;
+  color: var(--muted);
+}
+
+.rr-row {
+  padding: 18px 12px;
+  border-top: 1px solid var(--line);
+  transition: background .2s;
+}
+
+.rr-row:hover {
+  background: #e8e2d5;
+}
+
+.rr-row.is-done {
+  background: #e1e6db;
+}
+
+.rr-date,
+.rr-assignment {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.rr-date strong,
+.rr-assignment strong {
+  font-size: 15px;
+  font-weight: normal;
+}
+
+.rr-date span,
+.rr-assignment span {
+  font: 10px Arial, sans-serif;
+  color: var(--muted);
+}
+
+.rr-complete {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 10px;
+  background: transparent;
+  border: 1px solid #c7beac;
+  color: var(--green);
+  font: 9px Arial, sans-serif;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.rr-checkbox {
+  width: 14px;
+  height: 14px;
+  border: 1px solid #a9a18e;
+  display: grid;
+  place-items: center;
+}
+
+.is-done .rr-complete {
+  background: var(--green);
+  border-color: var(--green);
+  color: white;
+}
+
+.is-done .rr-checkbox {
+  border-color: white;
+}
+
+.rr-finish {
+  margin-top: 55px;
+  padding: 40px;
+  background: var(--green);
+  color: #f1ecdf;
+  text-align: center;
+}
+
+.rr-finish .rr-eyebrow {
+  color: #c5ad78;
+}
+
+.rr-finish h2 {
+  font-size: 48px;
+  font-weight: normal;
+  margin: 15px 0;
+}
+
+.rr-finish p {
+  color: #d0d2c5;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.rr-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 0 40px;
+  border-top: 1px solid var(--line);
+  font: 9px Arial, sans-serif;
+  letter-spacing: 1px;
+  color: var(--muted);
+}
+
+@media (max-width: 700px) {
+  .reading-room {
+    padding: 0 5%;
+  }
+
+  .rr-nav {
+    font-size: 7px;
+    gap: 10px;
+  }
+
+  .rr-feature {
+    grid-template-columns: 1fr;
+    padding: 25px;
+    gap: 35px;
+  }
+
+  .rr-book-cover {
+    max-width: 230px;
+    margin: auto;
+  }
+
+  .rr-book-details h2 {
+    font-size: 45px;
+  }
+
+  .rr-metadata {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .rr-table-head,
+  .rr-row {
+    grid-template-columns: .8fr 1fr 105px;
+    gap: 8px;
+  }
+
+  .rr-table-head {
+    font-size: 7px;
+  }
+
+  .rr-complete {
+    font-size: 8px;
+    padding: 9px 4px;
+  }
+
+  .rr-schedule-heading {
+    align-items: start;
+    gap: 20px;
+  }
+
+  .rr-schedule-heading h2 {
+    font-size: 34px;
+  }
+
+  .rr-finish {
+    padding: 30px 20px;
+  }
+
+  .rr-footer {
+    flex-direction: column;
+    gap: 12px;
+  }
+}

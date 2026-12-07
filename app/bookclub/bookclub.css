@@ -1,0 +1,209 @@
+
+.login-page {
+  min-height: 100vh;
+  padding: 30px;
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 45%, #294537 0%, #152d24 55%, #0d211a 100%);
+  color: #242b23;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.login-page::before {
+  content: "";
+  position: absolute;
+  inset: 16px;
+  border: 1px solid #b59a6250;
+  pointer-events: none;
+}
+
+.login-card {
+  position: relative;
+  width: min(100%, 480px);
+  padding: 65px 58px 35px;
+  text-align: center;
+  background: #f1ecdf;
+  box-shadow: 0 30px 100px #0005;
+  z-index: 1;
+}
+
+.login-card::before {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  border: 1px solid #b8aa8d;
+  pointer-events: none;
+}
+
+.login-eyebrow {
+  font: 9px Arial, sans-serif;
+  letter-spacing: 3px;
+  color: #81765e;
+}
+
+.login-monogram {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  margin: 38px auto 35px;
+  border: 1px solid #a18a5b;
+  border-radius: 50%;
+  color: #927849;
+  font-size: 22px;
+  font-style: italic;
+}
+
+.login-card h1 {
+  font-size: clamp(38px, 8vw, 55px);
+  font-weight: normal;
+  line-height: 1;
+  letter-spacing: -2px;
+  margin: 0 0 20px;
+  color: #24372b;
+}
+
+.login-subtitle {
+  max-width: 300px;
+  margin: 0 auto 42px;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #777465;
+  font-style: italic;
+}
+
+.login-card form {
+  text-align: left;
+}
+
+.login-card label {
+  display: block;
+  font: 9px Arial, sans-serif;
+  letter-spacing: 2px;
+  color: #82775e;
+  margin-bottom: 12px;
+}
+
+.login-card input {
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid #b5aa91;
+  background: transparent;
+  padding: 14px 2px;
+  color: #26372c;
+  font: 20px Georgia, serif;
+  outline: none;
+  border-radius: 0;
+}
+
+.login-card input:focus {
+  border-bottom: 1px solid #294a36;
+}
+
+.login-card input::placeholder {
+  color: #aaa18e;
+  font-style: italic;
+}
+
+.login-card form button,
+.jake-options button {
+  width: 100%;
+  padding: 19px;
+  margin-top: 30px;
+  border: 0;
+  background: #243c2e;
+  color: #f3ecdc;
+  font: 9px Arial, sans-serif;
+  letter-spacing: 3px;
+  cursor: pointer;
+  transition: background .2s;
+}
+
+.login-card button:hover {
+  background: #a08753;
+}
+
+.login-error {
+  color: #9a493b;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 15px 0 0;
+  font-style: italic;
+}
+
+.jake-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.jake-options button {
+  margin-top: 0;
+}
+
+.welcome-icon {
+  font-size: 45px;
+  color: #a08753;
+  margin: 35px 0 20px;
+}
+
+.enter-link {
+  display: block;
+  margin-top: 32px;
+  padding: 19px;
+  background: #243c2e;
+  color: #f3ecdc;
+  text-decoration: none;
+  font: 9px Arial, sans-serif;
+  letter-spacing: 3px;
+}
+
+.enter-link:hover {
+  background: #a08753;
+}
+
+.login-footer {
+  position: relative;
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid #d5cbb7;
+  color: #998c72;
+  font: 8px Arial, sans-serif;
+  letter-spacing: 2px;
+}
+
+.confetti {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.confetti span {
+  position: absolute;
+  top: -20px;
+  width: 9px;
+  height: 14px;
+  animation: confetti-fall 3s ease-in forwards;
+}
+
+@keyframes confetti-fall {
+  to {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 500px) {
+  .login-page {
+    padding: 20px;
+  }
+
+  .login-card {
+    padding: 55px 30px 30px;
+  }
+}
